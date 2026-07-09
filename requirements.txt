@@ -1,0 +1,17 @@
+# Core scientific stack
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+openpyxl            # read the .xlsx dataset (project 01)
+
+# Project 01 - classification
+xgboost
+scikit-optimize     # BayesSearchCV hyperparameter tuning
+
+# Project 02 - regression
+shap                # feature-attribution explainability
+
+# Notebook runtime
+jupyter

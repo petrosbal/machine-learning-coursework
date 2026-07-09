@@ -1,0 +1,65 @@
+Classifier Name,Training or test set,Balanced or unbalanced train set,Number of training samples,Number of non-healthy companies,True positives TP,True negatives TN,False positives FP,False negatives FN,ROC-AUC
+LDA,Train,Balanced (3:1),744,186,79,523,35,107,0.87
+LDA,Test,Unbalanced,2679,62,31,2399,218,31,0.83
+Logistic Regression,Train,Balanced (3:1),744,186,142,443,115,44,0.87
+Logistic Regression,Test,Unbalanced,2679,62,48,2003,614,14,0.84
+Decision Tree,Train,Balanced (3:1),744,186,179,448,110,7,0.96
+Decision Tree,Test,Unbalanced,2679,62,43,1923,694,19,0.77
+Random Forest,Train,Balanced (3:1),744,186,174,478,80,12,0.96
+Random Forest,Test,Unbalanced,2679,62,48,2078,539,14,0.86
+k-NN,Train,Balanced (3:1),744,186,186,558,0,0,1.0
+k-NN,Test,Unbalanced,2679,62,34,2329,288,28,0.84
+Naïve Bayes,Train,Balanced (3:1),744,186,86,504,54,100,0.85
+Naïve Bayes,Test,Unbalanced,2679,62,30,2318,299,32,0.82
+SVM,Train,Balanced (3:1),744,186,158,448,110,28,0.9
+SVM,Test,Unbalanced,2679,62,48,1976,641,14,0.85
+XGBoost,Train,Balanced (3:1),744,186,180,498,60,6,0.98
+XGBoost,Test,Unbalanced,2679,62,47,2113,504,15,0.86
+LDA,Train,Balanced (3:1),744,186,70,522,36,116,0.83
+LDA,Test,Unbalanced,2679,62,31,2438,179,31,0.87
+Logistic Regression,Train,Balanced (3:1),744,186,145,411,147,41,0.83
+Logistic Regression,Test,Unbalanced,2679,62,54,1956,661,8,0.86
+Decision Tree,Train,Balanced (3:1),744,186,165,287,271,21,0.78
+Decision Tree,Test,Unbalanced,2679,62,57,1259,1358,5,0.77
+Random Forest,Train,Balanced (3:1),744,186,180,494,64,6,0.98
+Random Forest,Test,Unbalanced,2679,62,51,2070,547,11,0.89
+k-NN,Train,Balanced (3:1),744,186,186,558,0,0,1.0
+k-NN,Test,Unbalanced,2679,62,34,2360,257,28,0.86
+Naïve Bayes,Train,Balanced (3:1),744,186,102,491,67,84,0.83
+Naïve Bayes,Test,Unbalanced,2679,62,43,2265,352,19,0.84
+SVM,Train,Balanced (3:1),744,186,154,392,166,32,0.85
+SVM,Test,Unbalanced,2679,62,55,1778,839,7,0.87
+XGBoost,Train,Balanced (3:1),744,186,182,507,51,4,0.99
+XGBoost,Test,Unbalanced,2679,62,49,2121,496,13,0.87
+LDA,Train,Balanced (3:1),744,186,81,518,40,105,0.85
+LDA,Test,Unbalanced,2679,62,19,2435,182,43,0.8
+Logistic Regression,Train,Balanced (3:1),744,186,147,438,120,39,0.85
+Logistic Regression,Test,Unbalanced,2679,62,38,2054,563,24,0.8
+Decision Tree,Train,Balanced (3:1),744,186,143,437,121,43,0.84
+Decision Tree,Test,Unbalanced,2679,62,30,2026,591,32,0.68
+Random Forest,Train,Balanced (3:1),744,186,168,467,91,18,0.95
+Random Forest,Test,Unbalanced,2679,62,37,2135,482,25,0.8
+k-NN,Train,Balanced (3:1),744,186,186,558,0,0,1.0
+k-NN,Test,Unbalanced,2679,62,19,2382,235,43,0.74
+Naïve Bayes,Train,Balanced (3:1),744,186,92,480,78,94,0.83
+Naïve Bayes,Test,Unbalanced,2679,62,22,2290,327,40,0.77
+SVM,Train,Balanced (3:1),744,186,156,440,118,30,0.89
+SVM,Test,Unbalanced,2679,62,40,2011,606,22,0.8
+XGBoost,Train,Balanced (3:1),744,186,186,558,0,0,1.0
+XGBoost,Test,Unbalanced,2679,62,30,2297,320,32,0.79
+LDA,Train,Balanced (3:1),744,186,77,528,30,109,0.85
+LDA,Test,Unbalanced,2679,62,21,2422,195,41,0.85
+Logistic Regression,Train,Balanced (3:1),744,186,141,433,125,45,0.85
+Logistic Regression,Test,Unbalanced,2679,62,50,2034,583,12,0.85
+Decision Tree,Train,Balanced (3:1),744,186,177,471,87,9,0.97
+Decision Tree,Test,Unbalanced,2679,62,35,1989,628,27,0.71
+Random Forest,Train,Balanced (3:1),744,186,186,538,20,0,1.0
+Random Forest,Test,Unbalanced,2679,62,43,2233,384,19,0.86
+k-NN,Train,Balanced (3:1),744,186,186,558,0,0,1.0
+k-NN,Test,Unbalanced,2679,62,32,2372,245,30,0.82
+Naïve Bayes,Train,Balanced (3:1),744,186,98,498,60,88,0.82
+Naïve Bayes,Test,Unbalanced,2679,62,32,2302,315,30,0.84
+SVM,Train,Balanced (3:1),744,186,149,447,111,37,0.89
+SVM,Test,Unbalanced,2679,62,50,2036,581,12,0.86
+XGBoost,Train,Balanced (3:1),744,186,186,558,0,0,1.0
+XGBoost,Test,Unbalanced,2679,62,36,2295,322,26,0.84
